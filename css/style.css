@@ -1,0 +1,331 @@
+
+:root {
+  --bg: #ffffff;
+  --card: #ffffff;
+  --text: #2a2a2a;
+  --muted: #7a7a7a;
+  --brand: #2f7de1;
+  --ring: #3a8bff33;
+  --radius: 14px;
+  --gap: 1rem;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+header.site {
+  position: sticky; top: 0; z-index: 10;
+  backdrop-filter: saturate(1.2) blur(10px);
+  background: #ffffffcc;
+  border-bottom: 1px solid #e3e3e3;
+}
+
+.wrap { max-width: 1200px; margin: 0 auto; padding: 1rem; }
+
+.brand {
+  display: flex; align-items: center; gap: .75rem;
+}
+
+.brand-logo {
+  width: 92px; 
+  display: grid; place-items: center; color: #111111; font-weight: 800;
+  letter-spacing: .5px;
+  font-size:36px;
+}
+
+.brand-logo + div span {font-size:24px;}
+
+nav.breadcrumb {
+  font-size: .9rem; color: var(--muted); margin-top: .25rem;
+}
+nav.breadcrumb a { color: inherit; text-decoration: none; }
+nav.breadcrumb a:hover { text-decoration: underline; }
+
+.toolbar {
+  display: grid; grid-template-columns: 1fr auto; gap: var(--gap);
+  margin-top: .75rem;
+}
+
+.search {
+  display: flex; gap: .5rem; align-items: center;
+  background: #f5f5f5; border: 1px solid #dcdcdc; border-radius: 12px;
+  padding: .5rem .75rem;
+}
+.search input {
+  flex: 1; background: transparent; border: 0; color: var(--text); outline: none;font-size: 18px;
+}
+
+.filters {
+  display: flex; gap: .5rem; align-items: center;
+}
+
+.chip {
+  border: 1px solid #d0d0d0; background: #f5f5f5; color: var(--muted);
+  padding: .45rem .7rem; border-radius: 999px; cursor: pointer; font-size: .9rem;
+}
+.chip[aria-pressed="true"] {
+  color: var(--text);
+  box-shadow: 0 0 0 3px var(--ring) inset;
+}
+
+main { padding-block: 1rem 2rem; }
+
+/* Grid de álbumes */
+.grid {
+  display: grid;
+  gap: calc(var(--gap) + .25rem);
+  grid-template-columns: repeat( auto-fill, minmax(240px, 1fr) );
+  align-items: start;
+}
+
+/* album */
+
+/* plegar / desplegar en búsqueda 
+.album-content { display: none;}
+*/
+.album {position:relative}
+
+.icon-gallery {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;  
+  position: absolute;
+  bottom: 5px;
+  margin-bottom: 60px;
+  z-index: 2;
+  left: 5px;
+}
+
+.icon-gallery svg {
+  width: 42px;     /* Ajusta el tamaño según lo necesites */
+  height: 42px; 
+}
+
+/*
+.icon-gallery:hover svg circle,
+.icon-gallery:hover svg rect
+{
+
+  fill: #262525;
+}^*/
+
+.album.open .album-content { display: block;}
+.album {
+  background: var(--card);
+  border: 1px solid #e3e3e3;
+  border-radius: var(--radius);
+  overflow: clip;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+.album:focus-within, .album:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -10px rgba(0,0,0,0.12);
+}
+
+.thumb {
+  aspect-ratio: 16/10;
+  background: #f2f2f2;
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.album-body {
+  padding: .9rem .9rem 1rem;
+  display: grid; gap: .45rem;
+}
+
+.album-title {
+  margin: 0;
+  font-size: 1.05rem; line-height: 1.3;
+}
+.album-title a {
+  color: inherit; text-decoration: none;
+}
+.album-title a:focus-visible, .album-title a:hover {
+  color: var(--brand); text-decoration: underline;
+  text-underline-offset: 3px; text-decoration-thickness: 1.5px;
+}
+
+.meta {
+  display: flex; gap: .6rem; align-items: center; flex-wrap: wrap;
+  color: var(--muted); font-size: .9rem;
+}
+
+.badge {
+  background: #e7f0ff; border: 1px solid #bcd5ff;
+  padding: .15rem .5rem; border-radius: .4rem; font-size: .8rem;
+}
+
+footer.site {
+  border-top: 1px solid #e3e3e3;
+  color: var(--muted);
+}
+
+/* Accesibilidad y focus */
+a, button, input, .chip { outline-offset: 2px; }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+
+/* Usamos <details> como tarjeta interactiva */
+.album {
+  border: 1px solid #e3e3e3;
+  border-radius: var(--radius);
+  background: var(--card);
+  overflow: clip;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+/* El resumen actúa como cabecera clicable (imagen + título) */
+.album > summary {
+  display: grid;
+  grid-template-columns: 1fr;
+  padding: 0; /* la imagen ocupa todo el ancho */
+  list-style: none; /* oculta el triángulo por defecto */
+  cursor: pointer;
+  outline: none;
+}
+.album > summary::-webkit-details-marker { display: none; }
+
+.album:hover {
+  transform: translateY(-2px);
+}
+
+/* Imagen de portada */
+.album > summary .thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  background: #f2f2f2;
+}
+
+/* Título/meta debajo de la imagen */
+.album > summary .album-body {
+  padding: .9rem .9rem 1rem;
+  display: grid; gap: .45rem;
+}
+
+/* Contenido expandible (lista de carpetas) */
+.album .album-content {
+  border-top: 1px solid #eee;
+  padding: .75rem .9rem 1rem;
+  background: #fff;
+}
+
+/* Lista de carpetas */
+.folder-list {
+  margin: 0; padding-left: 1rem;
+  display: grid; gap: .35rem;
+}
+.folder-list li a {
+  text-decoration: none;
+}
+.folder-list li a:hover, .folder-list li a:focus {
+  text-decoration: none;
+}
+
+
+/* --- Reset de listado --- */
+.folder-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+}
+
+.folder-list li { 
+  padding: .65rem .85rem; 
+  display: flex;
+  align-items: center;
+}
+
+.folder-list li::before {
+  content: "";
+  font-size: 1.1rem;
+  margin-right: 0.6rem;
+  opacity: .85;
+    transform: translateY(-50%);
+    
+    width: 0;
+    height: 2px;
+    
+    background-color: #333;
+    border-radius: 2px;
+    transition: width 0.25s ease, background-color 0.25s ease;
+    opacity: 0.8;
+
+}
+
+
+/* Efecto al pasar el ratón */
+.folder-list li:hover::before {
+    width: 26px;             
+    background-color: #0078d4; 
+    opacity: 1;
+}
+
+.folder-list li:hover a {
+  opacity: 1;
+}
+
+.folder-list a {
+  color: #333536;
+  font-weight: 500;
+  text-decoration: none;
+  flex-grow: 1;
+  transform: translateX(0);
+  transition: transform 0.3s ease;
+}
+.folder-list a:hover {
+  text-decoration: none;
+}
+
+.folder-list li:hover {
+  background: #eef3fa;
+  border-color: #cbd6e9;
+  transform: translateX(2px);
+}
+
+
+.folder-list li:hover::before {
+    width: 28px;               
+    background-color: #0078d4;
+    opacity: 1;
+}
+
+
+.folder-list li a {
+  display: inline-block;
+
+}
+
+.folder-list mark, h2 mark {
+  background: #5bb7fd;
+  color:white;
+  padding: 0 3px;
+}
+
+
+/* Estado abierto: refuerzo visual */
+.album[open] { 
+ /* box-shadow: 0 8px 20px -10px rgba(0,0,0,0.12), 0 0 0 1px #2f7de1aa inset;*/
+}
