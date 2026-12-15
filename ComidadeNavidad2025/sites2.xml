@@ -1,0 +1,55 @@
+<site-list version="16">
+  <created-by>
+    <tool>EMIESiteListManager</tool>
+    <version>12.0.0.0</version>
+    <date-created>02/09/2023 10:55:09</date-created>
+  </created-by>
+  <site url="g99ezgd901.geste.produccion.ss/wfo/">
+    <compat-mode>IE11</compat-mode>
+    <open-in allow-redirect="true">IE11</open-in>
+  </site>
+  <site url="www.portal.ss/intranetssPortal/portal/portlet/PortalRedirectorIE">
+    <compat-mode>IE11</compat-mode>
+    <open-in allow-redirect="true">IE11</open-in>
+  </site>
+  <site url="www.portal.ss/intranetssPortal/portal/portlet/PortalRedirectorArtemis">
+    <compat-mode>IE11</compat-mode>
+    <open-in allow-redirect="true">IE11</open-in>
+  </site>
+  <site url="g99enap7cy.99g.giss.ss:8080/qcbin/">
+    <compat-mode>IE11</compat-mode>
+    <open-in>IE11</open-in>
+  </site>
+  <site url="www.portal.ss/intranetssPortal/portal/portlet/PortalRedirectorSimple">
+    <compat-mode>IE11</compat-mode>
+    <open-in allow-redirect="true">IE11</open-in>
+  </site>
+  <site url="siebel.ismar.ss/analytics">
+    <compat-mode>IE8Enterprise</compat-mode>
+    <open-in allow-redirect="true">IE11</open-in>
+  </site>
+  <site url="g99dnap7ak.99g.giss.ss:8080/qcbin/">
+    <compat-mode>IE11</compat-mode>
+    <open-in>IE11</open-in>
+  </site>
+  <site url="10.99.48.162/analytics">
+    <compat-mode>IE8Enterprise</compat-mode>
+    <open-in allow-redirect="true">IE11</open-in>
+  </site>
+  <site url="webism.portal.ss">
+    <compat-mode>IE8Enterprise</compat-mode>
+    <open-in allow-redirect="true">IE11</open-in>
+  </site>
+  <site url="10.99.48.188/analytics">
+    <compat-mode>IE8Enterprise</compat-mode>
+    <open-in allow-redirect="true">IE11</open-in>
+  </site>
+  <site url="vwpdw002.portal.ss:3535">
+    <compat-mode>IE11</compat-mode>
+    <open-in>IE11</open-in>
+  </site>
+  <site url="sigp.redsara.es/portafirmas">
+    <compat-mode>IE11</compat-mode>
+    <open-in>IE11</open-in>
+  </site>
+</site-list>
