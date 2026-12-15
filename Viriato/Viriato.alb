@@ -1,0 +1,189 @@
+<webalbum version="1.8.2">
+  <title>Viriato</title>
+  <description>
+    <line>Comida de jubilación de nuestro compañero de la DP Viriato Calvo el 11 de abril de 2025</line>
+  </description>
+  <settings>
+    <photosize width="1024" height="768">custom</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\temp\Viriato\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8371.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8372.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8373.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8380.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8381.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8401.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8403.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8404.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8405.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8407.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8408.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8409.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8411.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8412.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8413.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8414.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8416.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8420.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8422.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8424.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8427.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8428.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8430.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8433.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8435.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8437.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8440.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8443.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8445.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8449.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8450.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8453.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8460.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8467.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8476.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8478.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8486.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8489.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8490.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8492.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8495.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8497.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8499.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8501.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8518.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8524.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8544.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8571.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8575.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8591.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8592.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8593.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8595.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8600.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\Jubilación de Viriato\IMG_8603.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>
