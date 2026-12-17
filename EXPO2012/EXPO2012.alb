@@ -1,0 +1,135 @@
+<webalbum version="1.8.2">
+  <title>EXPO2012</title>
+  <description>
+    <line>XI CONCURSO DE PINTURA Y FOTOGRAFÍA DE LA AFTGSS</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Documents and Settings\03GU0003\Escritorio\EXPO2012\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\F byn 1 PREMIO  SKYLINE .jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\F byn 2 PREMIO  COMPOSICION.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\F byn ACCESIT 1 EN EL MERCADO .jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\F byn ACCESIT 2 LA PAQUI Y LA MORA .jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\F color 1 PREMIO  CAMINANTE.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\F color 2 PREMIO AMIGOS .jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\F color ACCESIT 1 EN LA NIEBLA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\F color ACCESIT 2 COHESION Y EQUILIBRIO.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\f pint 1 PREMIO ELS FOCS.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\f pint 2 PREMIO BAJO EL MAR .jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\f pint ACCESIT 1 VIÑEDO AL ATARDECER .jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\f pint ACCESSIT  2 VIETNAM.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto byn 01 MIRANDO AL CIELO.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto byn 04 PISANDO FUERTE.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto byn 05 EL MUNDO EN MIS MANOS.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto byn 06 MIS DOS BICHOS.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto byn 07 ENCUENTRO.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto byn 10 NACIENDO A LA VIDA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 01 MIRADA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 02 TORRENTE URBANO.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 03 LOLA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 05 COGIENDO AIRE.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 07 MI VENTANA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 08 AMAPOLAS.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 09 SOMBRILLA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 10 DETALLE DE UNA FOGUERA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 11 PAPAVER.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 14 ESPANTAPAJAROS.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 15 FOGUERA EN 3D.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 16 EL OCASO DE UNA VIDA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\foto color 17 ESTELA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\pintura 02 MADONNA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\pintura 03 ARBOLEDA SILENCIOSA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\pintura 04 HIGOS CHUMBOS.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\pintura 05 LA FUENTE DE LA VIDA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\pintura 06 OLEAJE SALVAJE.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPO AFTGSS 2012\pintura 08 PALAU DALTAMIRA.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

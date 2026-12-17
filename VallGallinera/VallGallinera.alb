@@ -1,0 +1,339 @@
+<webalbum version="1.8.2">
+  <title>VallGallinera</title>
+  <description>
+    <line>Excursión organizada por la Asociación de Funcionarios a Vall de Gallinera</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Documents and Settings\03T30007\Escritorio\VallGallinera\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG1.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG11.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG11A.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG12A.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG13.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG15.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG16.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG17.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG18.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG19.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG2.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG20.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG20A.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG21.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG21A.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG22.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG23.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG24.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG25.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG25A.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG26.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG27.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG28.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG29.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG3.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG30.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG31.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG32.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG33.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG34.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG36.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG37.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG38.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG39.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG4.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG40.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG41.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG42.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG43.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG44.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG45.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG46.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG47.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG48.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG49.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG4A.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG5.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG50.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG51.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG52.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG53.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG54.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG55.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG56.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG57.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG58.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG59.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG6.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG60.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG61.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG62.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG63.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG64.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG65.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG66.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG67.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG68.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG7.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG70.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG71.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG72.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG73.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG74.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG75.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG76.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>OLYMPUS DIGITAL CAMERA         </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG77.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG79.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG7A.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG8.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG80.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG80A.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG81.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG82.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG83.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG84.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG85.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG86.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG87.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG88.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG89.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG9.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\vall gallinera\VG90.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

@@ -1,0 +1,401 @@
+<webalbum version="1.8.2">
+  <title>Damian</title>
+  <description>
+    <line>Comida de jubilación de Damian Roca, compañero de la URE de Orihuela celebrada el 30 de mayo de 2025</line>
+  </description>
+  <settings>
+    <photosize width="1024" height="768">custom</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\temp\Damian\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0343.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0338.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0339.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0340.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0341.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0342.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0344.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0345.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0347.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0348.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0349.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0350.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0351.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0352.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0353.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0354.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0355.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0356.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0357.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0358.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0360.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0361.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0362.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0363.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0364.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0365.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0366.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0367.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0368.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0369.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0370.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0371.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0372.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0373.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0374.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0375.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0376.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0377.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0378.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0380.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0382.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0383.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0384.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0385.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0386.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0387.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0388.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0390.JPG</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0389.JPG</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0391.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0392.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0393.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0394.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0395.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0396.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0397.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0398.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0399.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0400.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0401.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0402.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0403.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0404.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0405.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0406.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0407.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0408.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0409.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0410.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0411.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0412.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0413.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0414.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0415.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0416.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0417.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0418.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0420.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0421.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0422.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0423.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0424.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0425.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0426.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0427.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0428.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0429.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0430.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0431.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0432.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0433.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0434.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0435.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0436.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0437.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0438.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0439.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0440.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0441.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0442.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0443.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0444.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0445.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0446.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0447.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0449.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0450.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0451.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0452.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0453.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0454.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0455.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0456.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0457.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0458.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0459.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0460.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0461.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0462.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION DAMIAN\_MG_0464.JPG</filename>
+    </photo>
+  </photographs>
+</webalbum>

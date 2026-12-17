@@ -1,0 +1,279 @@
+<webalbum version="1.8.2">
+  <title>Font Roja</title>
+  <description>
+    <line>Jornada de senderismo y gastronomía organizada por la Asociación de Funcionarios el día 6/03/2010</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Documents and Settings\03T30007\Escritorio\FontRoja\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\01.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\02.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\03.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\04.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\05.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\05a.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\06.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\06A.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\06B.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\06C.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\06D.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\06E.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\06F.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>Digital StillCamera</line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\07.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>Digital StillCamera</line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\08.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>Digital StillCamera</line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\09.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\09a.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\09b.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>Digital StillCamera</line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\10.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>Digital StillCamera</line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\11.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>Digital StillCamera</line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\12.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\13.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\14.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\14a.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\15.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\16.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\17.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\18.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\19.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\20.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\21.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\22.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\23.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\24.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\24a.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\25.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\26.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\27.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\27a.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>                               </line>
+      </caption>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\27ab.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\27b.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\27c.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\28.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\29.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\30.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\31.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\32.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\33.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\34.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\35.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\36.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\37.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\38.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\39.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\40.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\41.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\42.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\43.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\44.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\45.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\46.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\47.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\48.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\49.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\50.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\51.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\52.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\53.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\54.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\55.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\56.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\57.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\58.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\59.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\60.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\61.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\62.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\Fotos\FONT ROJA\63.JPG</filename>
+    </photo>
+  </photographs>
+</webalbum>

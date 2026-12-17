@@ -1,0 +1,274 @@
+<webalbum version="1.8.2">
+  <title>IsabelCremades</title>
+  <description>
+    <line>Comida de jubiliación de nuestra compañera de la Administración 1 Isabel Cremades</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\IsabelCremades\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0824.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0830.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0833.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0838.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0844.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0845.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0847.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0848.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0852.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0853.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0859.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0862.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0864.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0866.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0867.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0868.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0871.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0872.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0873.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0876.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0881.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0883.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0884.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0888.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0893.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0895.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0903.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0905.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0906.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0915.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0924.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0928.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0931.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0932.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0933.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0935.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0937.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0940.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0944.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0947.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0951.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0954.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0956.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0958.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0959.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0961.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0963.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0964.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0966.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0970.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0972.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0977.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0980.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0985.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0987.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0992.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0993.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_0997.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1001.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1002.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1003.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1005.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1006.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1007.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1008.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1010.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1017.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1019.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1021.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1022.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1023.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1024.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1030.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1031.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1034.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1035.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1042.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1044.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1049.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Isabel Cremades\IMG_1054.JPG</filename>
+    </photo>
+  </photographs>
+</webalbum>

@@ -1,0 +1,150 @@
+<webalbum version="1.8.2">
+  <title>Antonio Sanchez</title>
+  <description>
+    <line>Comida de jubilación de Antonio Sánchez Segura celebrada en Montemar el día 7 de julio de 2023.</line>
+  </description>
+  <settings>
+    <photosize width="1024" height="768">custom</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>I:\INFORMAT\aa\AntonioSanchez\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_144755.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_144809.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_144849.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_144853.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160312_1.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160327.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160352.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160504.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160515.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160536.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160538.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160553.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160555.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160612.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160615.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160636.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160714_1.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160738.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160802.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160823_1.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_160826.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_161023.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_161025.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_161223.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_163812.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_163908.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_163909.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_172253.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_172311.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_172311_1.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_172313.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_172451.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_172843.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_172849.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_173134.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_173212.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_173214.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_173515.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_180223.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_180244.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\IMG_20230707_180419.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Antonio Sánchez\PANO_20230707_172751.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

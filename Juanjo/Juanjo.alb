@@ -1,0 +1,228 @@
+<webalbum version="1.8.2">
+  <title>Juanjo</title>
+  <description>
+    <line>Comida de jubilación de nuestro compañero de la Administración 1 Juanjo Monllor celebrada en Juan XXIII el 24/10/2025</line>
+  </description>
+  <settings>
+    <photosize width="1024" height="768">custom</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Users\03GU0003\Desktop\Juanjo\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0008.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0003.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0004.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0005.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0006.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0007.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0009.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0010.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0011.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0012.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0013.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0014.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0015.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0016.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0017.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0018.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0019.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0020.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0021.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0022.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0023.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0024.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0025.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0026.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0027.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0028.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0029.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0030.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0031.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0032.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0033.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0034.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0035.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0036.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0037.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0038.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0039.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0040.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0041.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0042.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0043.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0044.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0045.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0046.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0047.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0048.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0049.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0050.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0051.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0052.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0053.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0054.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0055.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0056.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0057.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0058.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0059.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0060.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0061.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0062.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0063.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0064.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0065.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0066.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0067.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0068.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0069.jpg</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Jubilación Juanjo\IMG-20251027-WA0070.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

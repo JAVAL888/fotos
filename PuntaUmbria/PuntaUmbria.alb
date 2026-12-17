@@ -1,0 +1,309 @@
+<webalbum version="1.8.2">
+  <title>Punta Umbria</title>
+  <description>
+    <line>Juegos Nacionales de la Seguridad Social en Punta Umbria 2009</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Documents and Settings\03T10002\Escritorio\PuntaUmbria\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\75.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\01.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\02.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\03.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\04.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\05.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\06.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\06a.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\07.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\08.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\09.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\10.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\11.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\11a.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\11b.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\11c.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\11d.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\12.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\12a.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\13.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\14.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\15.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\16.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\17.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\18.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\19.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\20.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\22.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\23.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\24.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\25.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\26.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\29.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\30.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\31.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\32.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\33.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\33a.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\34.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\35.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\36.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\39.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\40.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\41.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\42.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\43.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\44.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\45.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\46.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\47.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\48.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\49.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\50.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\51.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\52.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\53.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\54.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\55.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\56.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\57.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\58.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\59.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\60.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\61.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\62.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\63.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\64.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\64a.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\64b.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\64c.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\64d.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\65.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\66.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\67.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\68.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\69.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\70.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\71.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\72.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\73.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\FOTOS PUNTA UMBRIA\74.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

@@ -1,0 +1,117 @@
+<webalbum version="1.8.2">
+  <title>EXPO 2016</title>
+  <description>
+    <line>Concurso fotografía y pintura 2016</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\EXPO2016\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\BYN 06 1 PREMIO EN EL DESVAN M A Cabrerizo.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\BYN 05 FUMADOR J M Cartagena.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\BYN 04 2 PREMIO ESCALERA J M Cartagena.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\BYN 03 PEDRO 1 ACCESIT M A Cabrerizo.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\BYN 02 2 ACCESIT BACK M A Cabrerizo.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\BYN 01 ESPERANDOLAS J M Cartagena.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 05 OTOÑO M A Cabrerizo.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 04 AMANECE C Sahagun.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 03 LEVE SONRISA J M Cartagena.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 02 LIBELULAS C Sahagun.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 01 1 ACCESIT APICULTOR J M Cartagena.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 01 APICULTOR J M Cartagena.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 10 2 PREMIO REFLEJOS M Olcina.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 10 REFLEJOS M Olcina.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 09 PESCADOR J M Cartagena.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 08 CONTRACORRIENTE M A Cabrerizo.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 07 2 ACCESIT PAISAJE CON NIEBLA M A Cabrerizo.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 07 PAISAJE CON NIEBLA M A Cabrerizo.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\COLOR 06 1 PREMIO ROCIO C Sahagun.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 12 CODIGO ACTIVADO E S del Cerro.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 11 PROFUNDO D Suarez.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 10 A VISTA DE SATELITE D Suarez.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 09 1 PREMIO SUEÑO OLVIDADO C Pinilla.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 08 EN EL CANAL I Cremades.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 07 1 ACCESIT VISION MIXTA E Terres.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 06 2 PREMIO AL SOL C Quintana.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 05 LAGRIMAS DE TIERRA E Terres.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 04 EL JARDIN DE LA MEMORIA E S del Cerro.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 03 ZAHORI C Pinilla.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 02 MOLINOS C Quintana.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\FOTOS EXPO 2016\PINTURA 01 2 ACCESIT ENERGIA SOLAR I Cremades.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

@@ -1,0 +1,360 @@
+<webalbum version="1.8.2">
+  <title>NAVIDAD2014</title>
+  <description>
+    <line>Comida de Navidad de 2014</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\NAVIDAD2014\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4641.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4640.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4643.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4642.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4646.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4645.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4644.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4649.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4648.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4647.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4651.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4650.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4654.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4653.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4652.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4656.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4655.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4659.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4660.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4657.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4658.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4663.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4662.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4661.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4665.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4664.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4668.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4667.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4666.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4670.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4669.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4673.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4672.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4671.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4674copia.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4674.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4676.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4675.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4679.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4678.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4677.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4682.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4681.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4680.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4684.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4683.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4686.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4685.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4688.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4687.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4691.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4690.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4689.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4694.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4693.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4692.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4696.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4695.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4698.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4697.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4701.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4700.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4699.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4704.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4703.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4702.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4708.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4707.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4706.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4713.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4709.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4715.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4714.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4721.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4720.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4717.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4723.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4722.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4726.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4725.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4724.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4728.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4727.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4731.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4730.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4729.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4735.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4734.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4733.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4737.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4736.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4742.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4739.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4751.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4750.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4749.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4754.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4753.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4752.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4756.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4755.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4761.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4762.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4759.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4760.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4764.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4763.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4768.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4765.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4770.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4769.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2014 AFTGSS\img_4771.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

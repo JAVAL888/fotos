@@ -1,0 +1,519 @@
+<webalbum version="1.8.2">
+  <title>CARRASQUETA</title>
+  <description>
+    <line>Excursión a la Carrasqueta</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\CARRASQUETA\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta149.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta147.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta150.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta152.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta151.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta143.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta142.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta144.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta146.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta145.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta165.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta164.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta163.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta168.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta171.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta170.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta169.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta162.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta157.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta154.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta153.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta158.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta161.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta160.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta159.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta184.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta182.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta180.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta185.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta188.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta187.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta186.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta174.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta173.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta172.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta175.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta179.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta178.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta177.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta200.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta199.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta198.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta201.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta204.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta203.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta202.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta197.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta192.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta190.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta189.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta193.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta196.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta195.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta194.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0105.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0104.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0103.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0106.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0109.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0108.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0107.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta207.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta206.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\carraqueta205.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0098.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0102.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0101.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0099.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0120.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0119.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0118.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0121.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0124.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0123.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0122.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0117.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0112.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0111.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0110.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0113.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0116.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0115.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0114.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0139.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0137.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0136.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0140.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0150.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0149.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0141.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0127.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0126.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0125.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0129.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0134.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0131.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0130.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7344.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7343.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7340.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7346.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7350.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7349.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7347.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7326.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0155.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\dscn0154.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7336.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7339.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7338.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7337.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7367.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7366.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7363.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7368.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7371.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7370.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7369.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7356.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7353.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7351.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7357.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7361.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7359.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7358.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7383.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7382.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7380.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7386.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7385.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7384.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7379.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7375.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7374.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7373.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7378.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7377.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7376.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7396.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7395.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7394.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7400.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7404.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7402.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7401.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7389.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7388.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7387.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7390.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7393.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7392.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7391.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7457.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7449.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7440.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7476.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7466.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7461.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7439.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7413.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7412.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7411.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7438.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7437.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION CARRASQUETA\img_7432.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

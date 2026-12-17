@@ -1,0 +1,198 @@
+<webalbum version="1.8.2">
+  <title>TABARCA</title>
+  <description>
+    <line>Excusión a Tabarca organizada por la Asociación en Junio 2009</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Documents and Settings\03T30007\Escritorio\TABARCA\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\02.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\03.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\04.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\05.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\06.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\07.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\08.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\09.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\10.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\11.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\12.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\13.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\14.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\15.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\16.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\17.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\18.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\19.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\20.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\21.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\22.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\24.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\25.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\26.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\27.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\28.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\29.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\30.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\31.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\32.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\33.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\34.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\35.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\36.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>DIGITAL IMAGE </line>
+      </caption>
+      <filename>J:\ASOCIACION\TABARCA\37.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\38.JPG</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\TABARCA\39.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

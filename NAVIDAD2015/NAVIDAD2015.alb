@@ -1,0 +1,135 @@
+<webalbum version="1.8.2">
+  <title>NAVIDAD2015</title>
+  <description>
+    <line>Comidad de Navidad 2015</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\NAVIDAD2015\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050455.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050466.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050467.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050468.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050469.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050470.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050471.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050472.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050473.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050475.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050476.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050477.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050478.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050479.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050480.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050481.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050482.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050483.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050484.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050485.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050486.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050487.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050488.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050489.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050490.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050491.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050492.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050493.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050495.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050496.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050497.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050498.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050499.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050500.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050501.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050453.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2015 AFTGSS\P1050492B.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

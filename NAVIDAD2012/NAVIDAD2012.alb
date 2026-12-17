@@ -1,0 +1,150 @@
+<webalbum version="1.8.2">
+  <title>NAVIDAD2012</title>
+  <description>
+    <line>Comidad de Navidad 2012</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\NAVIDAD2012\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040109.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040111.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040112.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040113.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040114.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040115.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040116.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040117.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040118.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040119.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040120.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040121.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040122.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040123.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040124.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040125.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040126.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040127.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040128.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040129.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040131.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040132.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040134.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040135.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040136.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040137.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040138.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040139.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040140.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\P1040141.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7080.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7079.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7082.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7081.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7087.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7086.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7090.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7085.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7083.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7084.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7089.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\COMIDA NAVIDAD 2012 AFTGSS\dscf7088.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

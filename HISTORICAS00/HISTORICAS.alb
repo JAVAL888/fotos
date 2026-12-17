@@ -1,0 +1,264 @@
+<webalbum version="1.8.2">
+  <title>HISTORICAS</title>
+  <description>
+    <line>Fotos históricas, del año del pum</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\HISTORICAS\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\21.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\07.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\10.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\13.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\14.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\15.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\16.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\17.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\19.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\20.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\23.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\Sin título-10.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\Sin título-9.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\Sin título-6.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\Sin título-5.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\Sin título-4.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\Sin título-3.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\Sin título-2.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\diciembre1998.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\diciembre2000.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\diciembre1998_2.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\mayo1994.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\mayo1994_2.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\sinfecha1.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\fotos0003.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\fotos0004.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\fotos0001.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\fotos0002.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\fotos0005.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\ISI0007.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\fotos0008.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\fotos0007.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\fotos0006.jpg</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>SAMSUNG TECHWIN DIGIMAX-340    </line>
+      </caption>
+      <filename>D:\fotos\HISTORICAS\S3400045.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>SAMSUNG TECHWIN DIGIMAX-340    </line>
+      </caption>
+      <filename>D:\fotos\HISTORICAS\S3400056.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>SAMSUNG TECHWIN DIGIMAX-340    </line>
+      </caption>
+      <filename>D:\fotos\HISTORICAS\S3400058.JPG</filename>
+    </photo>
+    <photo>
+      <caption>
+        <line>SAMSUNG TECHWIN DIGIMAX-340    </line>
+      </caption>
+      <filename>D:\fotos\HISTORICAS\S3400073.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0543.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0544.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0545.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0546.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0547.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0548.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0549.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0550.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0551.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0552.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\CIMG0553.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comidanavidad06 004.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comidanavidad06 005.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comidanavidad06 006.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comidanavidad06 007.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comidanavidad06 008.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comidanavidad06 009.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comidanavidad06 010.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comidanavidad06 011.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comidanavidad06 012.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comidanavidad06 013.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\06_07_2001.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\12_1992.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\17_11_1998.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\17_12_2004.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\1986_1.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\1986_2.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\1993.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\1995UREELDA.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\abril1993.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\comida_Navidad 2005 .jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\diciembre04.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\JUBILACIONANTONIOBO.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\ISI0001.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\ISI0002.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\ISI0004.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\ISI0005.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\ISI0006.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\HISTORICAS\ISI0003.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

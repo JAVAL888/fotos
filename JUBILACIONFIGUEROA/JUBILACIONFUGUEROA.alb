@@ -1,0 +1,387 @@
+<webalbum version="1.8.2">
+  <title>JUBILACIONFUGUEROA</title>
+  <description>
+    <line>Comida de jubilaicón de María José Figueroa, celebrada en las Rejas el 15/04/2016</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\JUBILACIONFUGUEROA\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0472.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0474.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0477.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_150859.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_150941.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_151532.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_152008.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_152049.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_152058.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_152129.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_153136.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_153447.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_153542.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0481.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0486.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0491.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_155425.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_155437.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_155538.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0492.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_155620.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0493.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0496.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_155749.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_155751.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_160645.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0507.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_161327.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_161420.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\20160308_161423.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\DSC_0509-1.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6586.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6587.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6588.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6589.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6590.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6591.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6592.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6593.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6594.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6595.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6596.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6597.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6598.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6599.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6600.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6601.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6602.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6603.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6604.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6605.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6606.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6607.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6608.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6609.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6610.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6611.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6612.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6613.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6614.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6616.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6617.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6618.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6619.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6620.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6621.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6622.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6623.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6624.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6625.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6626.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6627.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6628.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6629.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6630.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6631.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6632.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6633.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6634.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6635.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6637.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6638.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6639.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6643.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6647.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6648.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6649.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6650.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6651.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6653.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6654.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6655.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6656.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6657.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6658.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6659.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6660.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6661.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6662.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6663.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6664.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6665.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6666.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6667.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6668.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6669.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6670.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6671.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6672.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6673.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6674.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6675.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6676.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6677.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6678.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6679.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\IMG_6680.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\FIGUE04.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\FIGUE05.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\FIGUE06.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION FIGUEROA\FIGUE07.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

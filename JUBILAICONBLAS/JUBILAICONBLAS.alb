@@ -1,0 +1,588 @@
+<webalbum version="1.8.2">
+  <title>JUBILAICONBLAS</title>
+  <description>
+    <line>Comida de jubilación de Blas</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\JUBILAICONBLAS\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas004.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas005.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas003.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas001.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas002.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas016.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas015.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas014.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas017.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas020.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas019.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas018.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas013.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas008.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas007.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas006.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas009.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas012.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas011.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas010.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas031.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas030.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas029.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas032.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas035.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas034.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas033.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas028.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas023.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas022.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas021.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas024.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas027.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas026.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas025.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas046.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas045.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas044.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas047.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas050.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas049.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas048.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas043.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas038.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas037.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas036.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas039.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas042.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas041.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas040.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas062.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas063.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas060.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas061.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas066.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas067.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas064.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas065.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas059.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas053.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas054.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas051.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas052.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas057.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas058.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas055.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas056.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas078.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas077.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas076.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas079.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas082.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas081.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas080.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas075.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas070.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas069.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas068.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas071.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas074.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas073.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas072.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas095.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas096.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas093.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas094.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas097.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas100.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas101.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas098.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas099.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas092.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas085.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas086.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas083.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas084.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas087.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas090.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas091.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas088.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas089.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas112.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas113.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas110.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas111.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas116.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas117.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas114.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas115.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas104.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas105.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas102.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas103.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas108.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas109.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas106.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas107.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas129.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas130.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas127.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas128.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas133.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas134.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas131.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas132.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas126.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas120.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas121.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas118.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas119.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas124.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas125.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas122.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas123.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas146.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas147.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas144.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas145.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas150.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas151.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas148.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas149.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas143.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas137.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas138.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas135.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas136.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas141.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas142.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas139.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas140.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas163.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas164.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas161.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas162.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas165.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas168.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas169.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas166.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas167.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas154.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas155.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas152.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas153.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas156.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas159.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas160.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas157.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas158.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas182.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas183.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas180.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas181.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas184.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas187.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas188.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas185.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas186.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas179.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas172.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas173.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas170.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas171.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas174.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas177.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas178.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas175.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\JUBILACION BLAS\jubilacionblas176.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

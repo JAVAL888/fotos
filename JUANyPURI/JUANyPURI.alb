@@ -1,0 +1,386 @@
+<webalbum version="1.8.2">
+  <title>JUANyPURI</title>
+  <description>
+    <line>Comida de jubilación de nuestros compañeors Juan Vicente Pina de la URE 1 y Purificación Navarro de la Administración 1, celebrada en Juan XXIII el 28 de noviembre de 2025.</line>
+  </description>
+  <settings>
+    <photosize width="1024" height="768">custom</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Users\03GU0003\Desktop\JUANyPURI\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0478.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0479.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0480.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0481.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0482.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0483.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0484.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0485.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0486.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0487.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0488.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0489.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0490.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0491.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0492.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0493.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0494.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0495.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0497.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0498.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0499.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0500.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0501.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0502.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0503.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0504.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0505.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0506.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0507.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0508.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0509.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0510.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0511.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0519.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0520.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0521.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0522.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0523.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0525.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0529.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0530.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0531.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0532.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0533.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0534.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0535.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0536.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0537.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0538.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0539.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0541.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0543.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0544.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0549.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0550.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0551.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0553.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0554.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0557.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0558.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0559.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0560.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0562.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0563.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0564.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0565.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0566.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0567.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0568.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0569.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0571.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0572.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0573.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0574.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0575.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0576.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0577.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0578.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0579.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0580.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0581.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0582.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0583.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0584.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0585.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0588.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0589.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0592.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0593.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0594.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0595.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0596.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0597.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0598.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0599.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0600.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0601.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0602.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0603.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0604.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0605.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0606.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0607.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0608.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0609.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0610.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0611.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0612.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0613.JPG</filename>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0614.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>C:\temp\JUBILACION JUAN Y PURI\_MG_0615.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+  </photographs>
+</webalbum>

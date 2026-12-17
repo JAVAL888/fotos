@@ -1,0 +1,184 @@
+<webalbum version="1.8.2">
+  <title>Concurso Pintura/Fotografía</title>
+  <description>
+    <line>Concurso de Pintura/fotografía organizado por la Asociación de Funcionarios</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Documents and Settings\03T30007\Escritorio\ConcursoPinturaFotografa\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <title>PRIMIER PREMIO</title>
+      <filename>D:\CONCURSO\01 PRIMER PREMIO.jpg</filename>
+    </photo>
+    <photo>
+      <title>SEGUNOD PREMIO</title>
+      <filename>D:\CONCURSO\02 SEGUNDO PREMIO.jpg</filename>
+    </photo>
+    <photo>
+      <title>PRIMER ACCESIT</title>
+      <filename>D:\CONCURSO\03 PRIMER ACCESIT.jpg</filename>
+    </photo>
+    <photo>
+      <title>SEGUNDO ACCESIT</title>
+      <filename>D:\CONCURSO\04 SEGUNO ACCESIT.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\05.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\06.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\07.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\08.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\09.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\10.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\11.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\12.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\13 PRIMER PREMIO BYN.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\14 SEGUNDO PREMIO BYN.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\15 PRIMER ACCESIT BYN.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\16 SEGUNDO ACCESIT BYN.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\17.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\18.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\19.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\20.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\21.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\22.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\23.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\24 PRIMER PREMIO COLOR.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\25 SEGUNDO PREMIO COLOR.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\26 PRIMER ACCESIT COLOR.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\27 SEGUNDO ACCESIT COLOR.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\28.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\29.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\30.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\31.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\32.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\33.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\34.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\35.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\36.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\37.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\38.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\39.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\40.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\41.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\42.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\43.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\44.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\45.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\46.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\47.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\48.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\49.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\50.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\51.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\CONCURSO\52.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

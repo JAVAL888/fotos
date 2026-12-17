@@ -1,0 +1,504 @@
+<webalbum version="1.8.2">
+  <title>Carlos Sanchez</title>
+  <description>
+    <line>Comida de jubilación Carlos Sánchez Granados celebrada el día 2/2/2018 en Juan XXIII</line>
+  </description>
+  <settings>
+    <photosize width="1024" height="768">custom</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\CarlosSanchez\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0135.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0138.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0141.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0143.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0145.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0147.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0148.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0150.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0151.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0153.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0154.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0158.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0160.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0161.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0162.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0163.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0164.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0165.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0167.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0168.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0170.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0172.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0173.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0175.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0176.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0177.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0178.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0179.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0180.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0183.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0184.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0185.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0186.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0187.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0189.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0191.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0192.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0194.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0195.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0196.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0199.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0200.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0202.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0204.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0207.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0209.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0211.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0213.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0215.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0217.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0219.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0220.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0222.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0226.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0229.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0232.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0233.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0234.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0236.JPG</filename>
+      <rotation>left</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0237.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0239.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0240.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0242.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0243.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0244.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0246.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0249.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0250.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0253.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0254.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0256.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0258.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0261.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0262.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0263.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0264.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0268.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0271.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0275.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0277.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0279.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0282.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0284.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0287.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0288.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0289.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0291.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0294.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0295.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0305.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0307.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0311.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0312.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0313.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0315.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0316.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0319.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0321.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0322.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0323.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0324.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0326.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0327.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0331.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0332.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0336.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0338.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0339.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0341.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0344.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0346.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0348.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0350.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0351.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0354.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0357.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0359.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0360.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0361.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0364.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0368.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0371.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0373.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0374.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0375.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0377.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0378.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0380.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0381.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0383.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0384.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0385.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0386.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0450.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0451.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0452.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0454.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0456.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0230.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_231.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0228.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0441.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0438.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0437.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0435.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0434.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0431.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0430.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0426.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0419.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0418.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0417.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0416.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0412.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0411.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0410.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0408.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0401.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Carlos Sanchez\IMG_0400.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

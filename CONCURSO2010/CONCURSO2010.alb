@@ -1,0 +1,111 @@
+<webalbum version="1.8.2">
+  <title>CONCURSO 2010</title>
+  <description>
+    <line>OBRAS CONCURSO 2010 AFTGSS ALICANTE</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Documents and Settings\03GU0003\Escritorio\CONCURSO2010\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FBYN1-AZID-Mª Luisa Gordero SEGUNDO PREMIO BYN.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FBYN2-EL BAÑO-MiguelA. García Cabrerizo.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FBYN3-UNIDOS-MiguelA. García Cabrerizo PRIMER ACCESIT BYN.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FBYN4-LA VENDEDORA DE SOMBREROS-MiguelA. García Cabrerizo PRIMER PREMIO BYN.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FBYN5-PAISAJE NEVADO-Pilar Martinez Delgado SEGUNDO ACCESIT BYN.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FBYN6-SOMBRA Y LUZ-Pilar Martinez Delgado.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC01-ROJO-Carlos Sahagún Casanova .jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC02-AZUL-Carlos Sahagún Casanova PRIMER ACCESIT COLOR.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC03-VERDE-Carlos Sahagún Casanova PRIMER PREMIO COLOR .jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC04-BENACANTIL-Vicente Muñoz Bru.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC05-EN KATMANDU-Mª Luisa Gotdero.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC06-NOCTURNA I-Miguel A. Garcia Cabrerizo.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC07-OTOÑO-Miguel A. Garcia Cabrerizo.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC08-MIRADA AL PASADO-Miguel A. Garcia Cabrerizo SEGUNDO PREMIO COLOR.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC09-EL PRINCIPIO DE LA VIDA-Javier Juan Jimenez.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC10-COLOR-Javier Juan Jimenez SEGUNDO ACCESIT COLOR.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC11-MAR EN CALMA-Pilar Martinez Delgado.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC12-AMANECE-Pilar Martinez Delgado.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\FC13- Y CAE LA NOCHE-Pilar Martinez Delgado.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\P01-SUBIDA A LOS LAGOS-Ángeles Sánchez.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\P02-EL NIDO-Ángeles Sánchez.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\P03-TOSCANA 2-Mª Carmen Torregrosa.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\P04-NATURALEZA 1-Mª José Marín.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\P05-NATURALEZ 2-Mª José Marín .jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\P06-TIEMPO DE LECTURA-Isabel Cremades PRIMER ACCESIT.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\P07-CODONY-Isabel Cremades PRIMER PREMIO .jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\P08-MEDITANDO-Mª José Martínez Bertomeu SEGUNDO ACCESIT.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\P09-VIVACIDAD-Mª José Martínez Bertomeu SEGUNDO PREMIO.jpg</filename>
+    </photo>
+    <photo>
+      <filename>J:\ASOCIACION\OBRAS CONCURSO 2010 AFTGSS ALICANTE\P10-MECIENDO OLVIDOS-Pilar Mollón.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

@@ -1,0 +1,340 @@
+<webalbum version="1.8.2">
+  <title>Comida Navidad 2016</title>
+  <description>
+    <line>Comida de Navidad organizada por la AFTGSS el 16/12/2016 en los salones San Vicente.</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\ComidaNavidad2016\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0503.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0504.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0507.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0508.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0509.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0510.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0511.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0512.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0513.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0515.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0516.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0517.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0518.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0519.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0520.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0521.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0522.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0523.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0524.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0525.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0526.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0527.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0528.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0529.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0532.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0533.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0534.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0535.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\IMG_0538.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\01-Comida Navidad Asociación 2016.JPG</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\02-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\03-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\04-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\05-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\06-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\07-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\08-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\09-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\10-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\11-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\12-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\13-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\14-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\15-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\16-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\17-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\18-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\19-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\20-Comida Navidad Asociación 2016.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\21-Comida Navidad Asociación 2016.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\22-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\23-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\24-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\25-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\26-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\27-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\28-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\29-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\30-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\31-Comida Navidad Asociación 2016.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\32-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\33-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\34-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\35-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\36-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\37-Comida Navidad Asociación 2016.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\38-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\39-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\40-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\41-Comida Navidad Asociación 2016.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\42-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\43-Comida Navidad Asociación 2016.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\44-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\45-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\46-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\47-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\48-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\49-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\50-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\51-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\52-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\53-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\54-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\55-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\56-Comida Navidad Asociación 2016.JPG</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\57-Comida Navidad Asociación 2016.JPG</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\58-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\59-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\60-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\61-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\62-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\63-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\64-Comida Navidad Asociación 2016.JPG</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\65-Comida Navidad Asociación 2016.JPG</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\66-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\67-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\68-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\69-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\70-Comida Navidad Asociación 2016.JPG</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\71-Comida Navidad Asociación 2016.JPG</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\72-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\73-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Comida Navidad Asociación 2016\74-Comida Navidad Asociación 2016.JPG</filename>
+    </photo>
+  </photographs>
+</webalbum>

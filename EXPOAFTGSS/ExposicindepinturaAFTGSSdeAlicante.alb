@@ -1,0 +1,129 @@
+<webalbum version="1.8.2">
+  <title>Exposición de pintura A.F.T.G.S.S. de Alicante</title>
+  <description>
+    <line>Exposición de pintura A.F.T.G.S.S. de Alicante</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Documents and Settings\03T30007\Escritorio\ExposicindepinturaAFTGSSdeAlicante\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\EXPOAFTGSS\CARLOS CONGOST 01.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\CARLOS CONGOST 02.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\CARLOS CONGOST 03.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\ELISA LALINDE 01.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\ELISA LALINDE 02.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\ELISA LALINDE 03.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\ELISA LALINDE 04.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\ELISA LALINDE 05.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\GLORIA BLANES 01.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\GLORIA BLANES 02.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\GLORIA BLANES 03.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\GLORIA BLANES 04.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\GLORIA BLANES 05.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\ISABEL CREMADES 01.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\ISABEL CREMADES 02.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\ISABEL CREMADES 03.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\ISABEL CREMADES 04.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\ISABEL CREMADES 05.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\M JOSE BERTOMEU 01.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\M JOSE BERTOMEU 02.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\M JOSE BERTOMEU 03.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\M JOSE BERTOMEU 04.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\M JOSE BERTOMEU 05.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\M JOSE BERTOMEU 06.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\M JOSE MARIN 01.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\MIGUEL A LOPEZ 01.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\MIGUEL A LOPEZ 02.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\MIGUEL A LOPEZ 03.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\MIGUEL A LOPEZ 04.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\MIGUEL A LOPEZ 05.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\NIEVES MARTINEZ 01.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\NIEVES MARTINEZ 02.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\NIEVES MARTINEZ 03.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\PILAR MOLLON 01.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\EXPOAFTGSS\PILAR MOLLON 02.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

@@ -1,0 +1,345 @@
+<webalbum version="1.8.2">
+  <title>BIAR2013</title>
+  <description>
+    <line>Excursión a Biar año 2013</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\BIAR2013\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b04.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b05.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b03.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b01.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b02.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b17.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b18.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b15.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b16.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b19.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b22.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b23.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b20.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b21.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b08.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b09.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b06.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b07.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b10.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b13.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b14.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b11.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b12.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b33.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b34.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b31.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b32.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b35.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b38.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b38bis.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b36.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b37.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b26.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b27.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b24.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b25.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b28.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b30.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b30bis.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b29.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b29bis.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b49.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b50.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b47bis.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b48.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b50bis.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b50bis3.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b50bis4.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b50bis1.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b50bis2.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b41.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b42.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b39.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b40.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b43.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b46.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b47.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b44.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b45.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b59bis.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b60.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b58.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b59.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b60bis.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b63.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b64.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b61.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b62.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b57.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b50bis7.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b51.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b50bis5.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b50bis6.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b52.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b55.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b56.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b53.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b54.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b72bis3.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b72bis4.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b72bis1.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b72bis2.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b73.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b76.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b77.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b74.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b75.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b67.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b68.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b65.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b66.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b69.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b72.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b72bis.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b70.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b71.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b85.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b84.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b86.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b88.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b87.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b83.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b79.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b78.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b80.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b82.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\EXCURSION BIAR 2013\b81.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>

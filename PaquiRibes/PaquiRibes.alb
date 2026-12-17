@@ -1,0 +1,195 @@
+<webalbum version="1.8.2">
+  <title>Paqui Ribes</title>
+  <description>
+    <line>Comida de jubilación de nuestra compañera de Prevención Paqui Ribes celebrada en julio de 2026</line>
+  </description>
+  <settings>
+    <photosize width="1024" height="768">custom</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Users\03GU0003\Desktop\PaquiRibes\</outputdirectory>
+    <navigateinloop>True</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9096.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_8995.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_8991.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_8997.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_8999.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9005.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9019.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9022.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9023.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9029.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9033.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9038.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9040.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9043.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9050.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9051.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9059.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9070.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9085.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9087.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9090.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9097.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9099.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9100.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9101.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9102.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9110.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9113.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9122.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9124.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9125.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9131.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9133.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9134.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9135.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9138.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9140.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9142.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9143.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9147.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9149.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9154.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9158.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9162.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9168.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9175.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9179.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9185.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9186.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9190.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9191.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9194.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9196.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9201.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9207.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9210.JPG</filename>
+    </photo>
+    <photo>
+      <filename>I:\INFORMAT\aa\Paqui Ribes\EAH_9216.JPG</filename>
+    </photo>
+  </photographs>
+</webalbum>

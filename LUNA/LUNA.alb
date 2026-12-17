@@ -1,0 +1,398 @@
+<webalbum version="1.8.2">
+  <title>LUNA</title>
+  <description>
+    <line>Comida de despedida de Juan Antonio Luna celebrada el 17/03/2017</line>
+  </description>
+  <settings>
+    <photosize width="800" height="600">large</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>D:\fotos\Intranet\LUNA\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150019.jpg</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150022.jpg</filename>
+      <rotation>right</rotation>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150043.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150046.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150048.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150318.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150330.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150401.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150452.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150534.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150553.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150608.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150636.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_150841.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_151007.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_151020.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_151138.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_151141.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0456.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0457.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0458.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0459.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0461.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0462.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0464B.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_161159.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_161215.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_161246.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_162505.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_162517.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_163015.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_163047.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_163056.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_163057.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_163207.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_163218.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_163222.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_163443.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_163447.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_163451.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_170229.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_170343.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_170353.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0465.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0466.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0467.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0468.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0470.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0471.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0472.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0473.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0474.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0475.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0476.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0477.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0478.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0479.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0480.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_171242.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0481.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_171255.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\20170317_171258.jpg</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0482.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0483.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0484.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0485.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0486.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0487.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0488.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0491.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0492.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0494.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0495.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0496.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0497.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0498.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0499.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0500.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0501.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0502.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0503.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0504.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0505.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0506.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0507.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0508.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0513.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0514.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0515.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0516.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0517.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0518.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0520.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0521.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0523.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0525.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0526.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0527.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0528.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0529.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0530.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0532.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0533.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0534.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0536.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0537.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0538.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0539.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0540.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0541.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0542.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0543.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0544.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0545.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0549.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0550.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0551.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0552.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0553.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0554.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0555.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0556.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0557.JPG</filename>
+    </photo>
+    <photo>
+      <filename>D:\fotos\Jubilación Luna (17_03_2017)\Carlos\IMG_0558.JPG</filename>
+    </photo>
+  </photographs>
+</webalbum>

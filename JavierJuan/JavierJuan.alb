@@ -1,0 +1,75 @@
+<webalbum version="1.8.2">
+  <title>Javier Juan</title>
+  <description>
+    <line>Comida de despedida del compañero de la Administración 2 Javier Juan, celebrada en Montemar el 22/11/2019</line>
+  </description>
+  <settings>
+    <photosize width="1024" height="768">custom</photosize>
+    <thumbsize width="100" height="75">medium</thumbsize>
+    <outputdirectory>C:\Users\03GU0003\Desktop\JavierJuan\</outputdirectory>
+    <navigateinloop>False</navigateinloop>
+  </settings>
+  <layout>
+    <colourscheme>Default</colourscheme>
+    <pagecolor>16777215</pagecolor>
+    <textcolor>0</textcolor>
+    <linkcolor>16711680</linkcolor>
+    <hotlinkcolor>255</hotlinkcolor>
+    <thumbnailrows>5</thumbnailrows>
+    <thumbnailcols>4</thumbnailcols>
+    <navigationbelowphoto>False</navigationbelowphoto>
+  </layout>
+  <photographs>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164217.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164230.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164307.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164329.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164334.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164436.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164455.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164604.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164622.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164640.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164750.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_164804.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_170224.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_170239.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_170244.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_170320.jpg</filename>
+    </photo>
+    <photo>
+      <filename>C:\Temp\Jubilación Javier Juan (22-11-2019)\20191122_180853.jpg</filename>
+    </photo>
+  </photographs>
+</webalbum>
